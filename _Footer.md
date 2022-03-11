@@ -1,0 +1,1 @@
+Copyright © Revnoplex 2019-2022
